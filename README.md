@@ -9,6 +9,7 @@ Below is a brief overview of the tools available in this repository:
 | Tools | Description |
 | :--- | :--- |
 | [api-migration](./api-migration) | Facilitates the migration of incident remediation progress across different environments, including SaaS ↔ Self-Hosted, Self-Hosted ↔ Self-Hosted, and SaaS ↔ SaaS. |
+| [endpoint-machine-scan-import](./endpoint-machine-scan-import) | Imports the machine-scan exports of servers that cannot reach GitGuardian (`ggshield machine submit --no-upload`) through the machine-scan upload API. One Python file, standard library only. |
 | [ghes-installer](./ghes-installer) | Instructions and scripts to install on GitHub Enterprise Server automatically at scale. |
 | [helm-pg-redis-poc](./helm-pg-redis-poc) | Helm values and install commands to deploy PostgreSQL and Redis for GitGuardian (PoC/testing only). Includes small/medium/large presets aligned with [Scaling](https://docs.gitguardian.com/self-hosting/management/infrastructure-management/scaling). |
 | [helm-preflights](./helm-preflights) | Ensures GitGuardian requirements are met prior installation or upgrade via [Helm on existing clusters](https://docs.gitguardian.com/self-hosting/installation/installation-existing-helm) by conducting tests from both the local user and the Kubernetes cluster. |
